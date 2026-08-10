@@ -20,11 +20,36 @@ The first connector provides the data, whereas the second connector consumes the
 
 ### Data 
 
-Right now the following data is used:
-- [WeatherObserved](https://github.com/smart-data-models/dataModel.Weather/blob/master/WeatherObserved/doc/spec.md)
-  - Shows the current observed weather in Paderborn. Updates every 3 hours.
-- [WeatherForecast](https://github.com/smart-data-models/dataModel.Weather/blob/master/WeatherForecast/doc/spec.md)
-  -  Shows the weather forecast of Paderborn. Updates every 3 hours.
+Right now, the following data is used:
+
+* [WeatherObserved](https://github.com/smart-data-models/dataModel.Weather/blob/master/WeatherObserved/doc/spec.md)
+
+  * Shows the current observed weather in Paderborn. Updates every 3 hours.
+
+* [WeatherForecast](https://github.com/smart-data-models/dataModel.Weather/blob/master/WeatherForecast/doc/spec.md)
+
+  * Shows the weather forecast for Paderborn. Updates every 3 hours.
+
+* [RestrictedTrafficArea](https://github.com/smart-data-models/dataModel.Transportation/blob/master/RestrictedTrafficArea/doc/spec.md)
+
+  * Returns active traffic restrictions and road closures affecting specific road segments, including restriction details, affected locations, and validity periods. This data can be used for route planning and traffic management.
+
+* [EVChargingStation](https://github.com/smart-data-models/dataModel.Transportation/blob/master/EVChargingStation/doc/spec.md)
+
+  * Returns electric vehicle charging stations along German motorways, including location and charging infrastructure information. Useful for EV route planning and charging availability services.
+
+* [ParkingSite](https://github.com/smart-data-models/dataModel.Parking/blob/master/ParkingSite/doc/spec.md)
+
+  * Returns motorway rest areas and service locations that can be used for trip planning, driver assistance, and logistics applications.
+
+* [CityWork](https://github.com/smart-data-models/dataModel.Transportation/blob/master/CityWork/doc/spec.md)
+
+  * Returns information about active roadworks and construction activities that may impact traffic flow, accessibility, or travel times. This data can be used to improve route calculations and traffic awareness.
+
+* [Alert](https://github.com/smart-data-models/dataModel.Alert/blob/master/Alert/doc/spec.md)
+
+  * Returns current traffic warnings, incidents, hazards, and other traffic-related events affecting motorway traffic. Useful for traffic monitoring, routing, and traveler information services.
+
 
 ## Mobility Dataspace (MDS)
 
