@@ -66,3 +66,10 @@ There is a connector as a service (CaaS) running in the MDS for the NeMo.bil pro
 Right now the following data can be accessed:
  - [data.mds.localHazardInformation.tjtail_T](https://connector-mds-prod.edc.aws.bmw.cloud/api/dsp/2025-1)
    - Dataset for the 'Dangerous Slowdown' provided by BMW AG. Each event is generated out of respective vehicle signals (e.g. dynamic stabilization control (DSC)) in a completely anonymized way. The position information given consists of up to three consecutive points sorted by time, only one point has a timestamp, that is rounded to 5 minutes. The events are provided for the geographic rectangle given by northLatitude = 71.5, southLatitude = 34.5, eastLongitude = 65.0, westLongitude = -11.0 . The dataset contains events of the last 30 minutes and gets updated every 5 minutes. Please note that the datasets are deactivated between von 7 pm - 6 am CEST and during the weekend.
+
+
+# Finanziert von der Europäischen Union – NextGenerationEU
+![Finanziert von der Europäischen Union – NextGenerationEU](images/ForderlogoDE.jpg)
+
+# Funded by the European Union – NextGenerationEU
+![Funded by the European Union – NextGenerationEU](images/ForderlogoEN.jpg)
